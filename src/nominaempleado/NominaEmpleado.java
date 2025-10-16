@@ -8,13 +8,52 @@ package nominaempleado;
  *
  * @author emilioromo147
  */
-public class NominaEmpleado {
+import java.util.Scanner;
 
-    /**
-     * @param args the command line arguments
-     */
+public class NominaEmpleado {
     public static void main(String[] args) {
-        // TODO code application logic here
+        Scanner scanner = new Scanner(System.in);
+
+        // Primer empleado
+        System.out.println("Ingrese los datos del primer empleado:");
+        System.out.print("Nombre: ");
+        String nombre1 = scanner.nextLine();
+
+        System.out.print("Apellido: ");
+        String apellido1 = scanner.nextLine();
+
+        System.out.print("Salario mensual: ");
+        double salario1 = scanner.nextDouble();
+        scanner.nextLine(); // Limpiar buffer
+
+        Empleado empleado1 = new Empleado(nombre1, apellido1, salario1);
+
+        // Segundo empleado
+        System.out.println("\nIngrese los datos del segundo empleado:");
+        System.out.print("Nombre: ");
+        String nombre2 = scanner.nextLine();
+
+        System.out.print("Apellido: ");
+        String apellido2 = scanner.nextLine();
+
+        System.out.print("Salario mensual: ");
+        double salario2 = scanner.nextDouble();
+
+        Empleado empleado2 = new Empleado(nombre2, apellido2, salario2);
+
+        // Mostrar información
+        System.out.println("\nInformación del primer empleado:");
+        empleado1.mostrarInformacion();
+
+        System.out.println("\nInformación del segundo empleado:");
+        empleado2.mostrarInformacion();
+
+        scanner.close();
     }
-    
 }
+
+
+
+
+    
+
